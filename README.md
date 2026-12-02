@@ -38,13 +38,6 @@ A501:02-030405*0607,08,095a
 
 
 
-联系开发者
-
-微信
-
-
-![](https://gitee.com/strongercjd/Onbon-Protocol-Analysis/raw/master/image/006.jpg)
-
 # 2.协议区分
 
 字库卡协议
